@@ -1,0 +1,22 @@
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Database
+backend/*.db
+backend/*.db-journal
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# System
+.DS_Store
